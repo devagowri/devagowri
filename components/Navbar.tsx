@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function Navbar() {
     return (
         <header className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-7xl">
-            <div className="flex items-center justify-between rounded-full border border-border bg-white/90 backdrop-blur-xl px-6 py-3 shadow-sm">
+            <div className="flex items-center justify-between rounded-full border border-border bg-white/90 backdrop-blur-xl px-6 py-2 shadow-sm">
 
                 <Link href="/" className="text-2xl font-semibold tracking-tight text-foreground">
                     Stay<span className="text-primary">Nest.</span>
