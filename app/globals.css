@@ -1,53 +1,54 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F8F7F2;
-  --foreground: #263B32;
-
-  --primary: #52634B;
-  --primary-hover: #40523B;
-
-  --secondary: #E8E5DA;
-  --accent: #A3A987;
-
-  --surface: #FFFFFF;
-  --surface-hover: #EEF0E8;
-
-  --text-primary: #263B32;
-  --text-secondary: #68736A;
-
-  --border: #E6E7DF;
-
-  --success: #527C55;
-  --rating: #D9A441;
+  --background: #f8f7f2;
+  --foreground: #263b32;
+  --primary: #52634b;
+  --primary-hover: #40523b;
+  --secondary: #e8e5da;
+  --accent: #a3a987;
+  --surface: #ffffff;
+  --surface-hover: #eef0e8;
+  --text-primary: #263b32;
+  --text-secondary: #68736a;
+  --border: #e6e7df;
+  --success: #527c55;
+  --rating: #d9a441;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
-
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
-
   --color-surface: var(--surface);
   --color-surface-hover: var(--surface-hover);
-
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
-
   --color-border: var(--border);
   --color-success: var(--success);
   --color-rating: var(--rating);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: monospace;
+}
 
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
 }
 
 body {
+  min-height: 100%;
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
+
