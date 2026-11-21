@@ -5,8 +5,6 @@ import Brand from "@/components/Brand";
 const details = [
   ["EMAIL", "rajimanthra1975@gmail.com"],
   ["FULL ADDRESS", "Manthara, Varkala, Edava, Keralam 695311"],
-  ["SOCIAL MEDIA", "[Add your Instagram or Facebook]"],
-  ["CHECK-IN / CHECK-OUT", "[Add your check-in and check-out times]"],
 ];
 
 export default function SiteFooter() {

@@ -5,6 +5,7 @@ import About from "@/components/About";
 import Rooms from "@/components/Rooms";
 import ExploreVarkala from "@/components/ExploreVarkala";
 import Location from "@/components/Location";
+import Gallery from "@/components/Gallery";
 import SiteFooter from "@/components/SiteFooter";
 
 export default function LandingPage() {
@@ -15,6 +16,7 @@ export default function LandingPage() {
       <BookingSearch />
       <About />
       <Rooms />
+      <Gallery />
       <ExploreVarkala />
       <Location />
       <SiteFooter />

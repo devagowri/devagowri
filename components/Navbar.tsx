@@ -5,6 +5,7 @@ import Brand from "@/components/Brand";
 const links = [
     { label: "The stay", href: "/#about" },
     { label: "Rooms", href: "/#rooms" },
+    { label: "Gallery", href: "/gallery" },
     { label: "Explore Varkala", href: "/#experiences" },
     { label: "Location", href: "/#location" },
     { label: "Contact", href: "/booking#contact" },
