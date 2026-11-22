@@ -7,6 +7,7 @@ import ExploreVarkala from "@/components/ExploreVarkala";
 import Location from "@/components/Location";
 import Gallery from "@/components/Gallery";
 import SiteFooter from "@/components/SiteFooter";
+import FrequentlyAskedQuestions from "@/components/FrequentlyAskedQuestions";
 
 export default function LandingPage() {
   return (
@@ -18,6 +19,7 @@ export default function LandingPage() {
       <Rooms />
       <Gallery />
       <ExploreVarkala />
+      <FrequentlyAskedQuestions />
       <Location />
       <SiteFooter />
     </>
