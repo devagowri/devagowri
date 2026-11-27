@@ -17,7 +17,12 @@ export default function About() {
       </div>
       <div className="grid gap-8 pb-10 md:grid-cols-[1.1fr_0.8fr] md:items-end md:gap-16">
         <h2 className="font-serif text-4xl leading-[1.05] tracking-[-0.045em] sm:text-5xl lg:text-6xl">Good things happen<br />when you <em className="font-normal text-[#a98558]">slow down.</em></h2>
-        <div><p className="text-sm leading-7 text-text-secondary">Just the right distance from the bustle, Devagowri Ocean View is a private service villa made for feeling at ease. Wake to birdsong, find your own rhythm, and let the coast set the pace.</p><Link href="/booking#contact" className="mt-5 inline-flex items-center gap-3 border-b border-primary/40 pb-2 text-sm text-primary">A little about us <ArrowUpRight size={15} /></Link></div>
+        <div>
+          <p className="text-sm leading-7 text-text-secondary">
+            Devagowri Ocean View is a private homestay and service villa in Manthara, Varkala, close to the beaches, cafés and landmarks of Kerala&apos;s coast. Made for quiet mornings, relaxed family stays and easy trips around Varkala, it is a comfortable base for guests looking for a peaceful place near Varkala Beach.
+          </p>
+          <Link href="/booking#contact" className="mt-5 inline-flex items-center gap-3 border-b border-primary/40 pb-2 text-sm text-primary">A little about us <ArrowUpRight size={15} /></Link>
+        </div>
       </div>
       <div className="grid gap-4 md:grid-cols-[1.15fr_0.85fr]">
         <div className="relative min-h-[320px] overflow-hidden sm:min-h-[410px]">
