@@ -104,7 +104,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           `}
         </Script>
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-MKPHZKDJ"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WBZWNJFZ"
           strategy="afterInteractive"
         />
       </head>
