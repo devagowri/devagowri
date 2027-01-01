@@ -4,9 +4,12 @@
 
 ## Official pages
 
-- [Home](https://devagowri.com/)
-- [Photos and gallery](https://devagowri.com/gallery)
-- [Check room availability](https://devagowri.com/booking)
+- [Home](https://www.devagowri.com/)
+- [Rooms](https://www.devagowri.com/rooms)
+- [Photos and gallery](https://www.devagowri.com/gallery)
+- [Check room availability](https://www.devagowri.com/booking)
+- [Things to do in Varkala](https://www.devagowri.com/things-to-do-in-varkala)
+- [How to reach](https://www.devagowri.com/how-to-reach)
 
 ## Property details
 

@@ -1,13 +1,9 @@
 import type { MetadataRoute } from "next";
+import { SITE } from "@/constants/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://devagowri.com";
-
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: `${SITE.url}/sitemap.xml`,
   };
 }
