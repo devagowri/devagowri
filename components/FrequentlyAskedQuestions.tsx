@@ -1,3 +1,6 @@
+import { Plus } from "lucide-react";
+import JsonLd from "@/components/JsonLd";
+
 const questions = [
   {
     question: "Where is Devagowri Ocean View located?",
@@ -41,24 +44,21 @@ export default function FrequentlyAskedQuestions() {
   };
 
   return (
-    <section className="mx-auto max-w-7xl px-6 py-16 sm:px-10 sm:py-20 lg:px-16" aria-labelledby="faq-heading">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <span className="text-xs font-semibold tracking-[0.16em] text-primary">PLAN YOUR STAY</span>
-      <h2 id="faq-heading" className="mt-3 max-w-xl font-serif text-4xl tracking-[-0.04em] sm:text-5xl">
-        Frequently asked <em className="font-normal text-[#a98558]">questions.</em>
-      </h2>
-      <div className="mt-8 grid gap-px border border-border bg-border md:grid-cols-2">
-        {questions.map(({ question, answer }) => (
-          <details key={question} className="group bg-background p-5 sm:p-6">
-            <summary className="cursor-pointer list-none pr-8 text-base font-semibold text-foreground">
-              {question}
-            </summary>
-            <p className="mt-3 text-sm leading-7 text-text-secondary">{answer}</p>
-          </details>
-        ))}
+    <section className="band" aria-labelledby="faq-heading">
+      <JsonLd data={faqSchema} />
+      <div className="wrap grid gap-8 lg:grid-cols-[5fr_7fr] lg:gap-16">
+        <h2 id="faq-heading">Before you book</h2>
+        <div className="border-t border-line">
+          {questions.map(({ question, answer }) => (
+            <details key={question} className="question border-b border-line">
+              <summary>
+                {question}
+                <Plus size={20} strokeWidth={1.75} aria-hidden="true" />
+              </summary>
+              <p className="max-w-[62ch] pb-6 text-soft">{answer}</p>
+            </details>
+          ))}
+        </div>
       </div>
     </section>
   );

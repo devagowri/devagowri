@@ -1,7 +1,7 @@
 export const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Services", href: "#services" },
-    { name: "Gallery", href: "#gallery" },
-    { name: "Testimonials", href: "#testimonials" },
+  { label: "Rooms", href: "/rooms" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Things to do", href: "/things-to-do-in-varkala" },
+  { label: "Getting here", href: "/how-to-reach" },
+  { label: "Contact", href: "/booking#contact" },
 ];

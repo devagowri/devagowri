@@ -1,0 +1,38 @@
+export const heroSlides = [
+  {
+    name: "pool",
+    lead: "A homestay with a pool near",
+    title: ["Varkala", "Beach"],
+    label: "the pool and palms",
+    photo: "/pool-palm-view.jpeg",
+    front: "/palm-trunks.webp",
+    alt: "The swimming pool at Devagowri Ocean View, reflecting tall coconut palms",
+  },
+  {
+    name: "garden",
+    lead: "Take a dip in our",
+    title: ["Garden", "Pool"],
+    label: "the pool from above",
+    photo: "/interior-passage.jpeg",
+    front: "/banana-leaf.webp",
+    alt: "The swimming pool seen from above, with banana leaves and tiled roofs around it",
+  },
+  {
+    name: "villa",
+    lead: "Come back after sunset to",
+    title: ["Warm", "Lights"],
+    label: "the villa at night",
+    photo: "/hero.jpg",
+    front: "/villa-palm.webp",
+    alt: "The two-storey villa lit up at night behind the garden",
+  },
+  {
+    name: "room",
+    lead: "After the beach, sink into",
+    title: ["Fresh", "Linen"],
+    label: "a bedroom",
+    photo: "/bedroom4.jpg",
+    front: null,
+    alt: "Double bed with two towel swans and wooden bedside tables",
+  },
+];

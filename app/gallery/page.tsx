@@ -1,23 +1,25 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
+import BookingPrompt from "@/components/BookingPrompt";
 import Gallery from "@/components/Gallery";
-import SiteFooter from "@/components/SiteFooter";
+import JsonLd from "@/components/JsonLd";
+import PageIntro from "@/components/PageIntro";
+import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Photos & Gallery",
-  alternates: {
-    canonical: "/gallery",
-  },
-  description:
-    "View photos of the rooms, swimming pool, garden and welcoming spaces at Devagowri Ocean View Service Villa in Varkala.",
-  openGraph: {
-    title: "Photos & Gallery | Devagowri Ocean View",
-    description:
-      "Explore the rooms, pool, garden and welcoming spaces at Devagowri Ocean View in Varkala.",
-    images: [{ url: "/tropical-pool.jpeg", alt: "Pool and garden at Devagowri Ocean View" }],
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Photos of the Pool, Garden and Rooms",
+  description: "See the swimming pool, garden, rooms and bathrooms at Devagowri Ocean View, a homestay in Manthara, Varkala.",
+  path: "/gallery",
+});
 
 export default function GalleryPage() {
-  return <><Navbar /><main className="pt-8"><Gallery full /></main><SiteFooter /></>;
+  return (
+    <>
+      <PageIntro title="Photos of the homestay">The pool, the garden, the rooms and the house as they are</PageIntro>
+      <div className="wrap pb-20 md:pb-28">
+        <Gallery />
+      </div>
+      <BookingPrompt />
+      <JsonLd data={breadcrumbSchema("Gallery", "/gallery")} />
+    </>
+  );
 }

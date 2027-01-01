@@ -1,23 +1,17 @@
 import type { MetadataRoute } from "next";
+import { galleryGroups } from "@/constants/gallery";
+import { rooms } from "@/constants/rooms";
+import { SITE } from "@/constants/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://devagowri.com";
+  const galleryImages = galleryGroups.flatMap((group) => group.photos.map((photo) => SITE.url + photo.src));
 
   return [
-    {
-      url: baseUrl,
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/gallery`,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/booking`,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
+    { url: SITE.url, images: [`${SITE.url}/pool-palm-view.jpeg`] },
+    { url: `${SITE.url}/rooms`, images: rooms.map((room) => SITE.url + room.image) },
+    { url: `${SITE.url}/gallery`, images: galleryImages },
+    { url: `${SITE.url}/things-to-do-in-varkala` },
+    { url: `${SITE.url}/how-to-reach` },
+    { url: `${SITE.url}/booking` },
   ];
 }
